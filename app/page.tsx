@@ -387,8 +387,8 @@ export default function Home() {
               Jetzt unverbindlich anfragen
             </h2>
             <p className="mt-4 max-w-md text-slate-300">
-              Senden Sie uns Ihre Anfrage bequem über das Formular. Wir melden
-              uns schnellstmöglich zurück.
+              Schreiben Sie uns per E-Mail oder WhatsApp. Wir melden uns
+              schnellstmöglich zurück.
             </p>
 
             <div className="mt-8 space-y-4 text-sm text-slate-300">
@@ -397,7 +397,7 @@ export default function Home() {
               </p>
               <p>
                 <span className="font-semibold text-white">1) Anfrage senden</span>{" "}
-                – per Formular oder WhatsApp, gern mit kurzen Details.
+                – per E-Mail oder WhatsApp, gern mit kurzen Details.
               </p>
               <p>
                 <span className="font-semibold text-white">2) Rückmeldung</span>{" "}
@@ -429,31 +429,6 @@ export default function Home() {
               </a>
             </div>
           </div>
-
-          <form className="rounded-[2rem] bg-white p-8 text-slate-900 shadow-xl">
-            <div className="grid gap-4">
-              <input
-                type="text"
-                placeholder="Name"
-                className="rounded-2xl border border-slate-300 px-4 py-3 outline-none focus:border-teal-600"
-              />
-              <input
-                type="text"
-                placeholder="E-Mail oder Telefonnummer"
-                className="rounded-2xl border border-slate-300 px-4 py-3 outline-none focus:border-teal-600"
-              />
-              <textarea
-                placeholder="Ihre Nachricht"
-                className="min-h-[120px] rounded-2xl border border-slate-300 px-4 py-3 outline-none focus:border-teal-600"
-              />
-              <button
-                type="submit"
-                className="rounded-2xl bg-teal-600 px-5 py-4 font-semibold text-white transition hover:bg-teal-700"
-              >
-                Anfrage senden
-              </button>
-            </div>
-          </form>
         </div>
       </section>
 
@@ -503,7 +478,7 @@ export default function Home() {
                 WhatsApp schreiben
               </a>
               <a href="#contact" className="block hover:text-teal-700">
-                Kontaktformular
+                Kontakt
               </a>
             </div>
           </div>
