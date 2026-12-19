@@ -157,7 +157,7 @@ function ReviewsFallback({ showConfigHint }: { showConfigHint: boolean }) {
         href={GOOGLE_PROFILE_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-5 inline-flex items-center rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700"
+        className="mt-5 inline-flex items-center rounded-full bg-amber-800 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-amber-900"
       >
         Bewertungen bei Google ansehen
       </a>
