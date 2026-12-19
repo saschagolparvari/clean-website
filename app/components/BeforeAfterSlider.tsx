@@ -85,7 +85,7 @@ export default function BeforeAfterSlider({
           style={{ left: `${position}%` }}
         />
         <div
-          className="absolute top-1/2 flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-teal-600 shadow-md"
+          className="absolute top-1/2 flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-amber-800 shadow-md"
           style={{ left: `${position}%` }}
         >
           ↔
