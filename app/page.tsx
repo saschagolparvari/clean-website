@@ -135,8 +135,8 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="premium-hero">
-        <div className="hero-inner"><div className="hero-copy"><p className="hero-kicker">CLEAN SERVICE GASHI</p><h1>Professionelle Gebäudereinigung<br/><span>in Hagen & Umgebung</span></h1><div className="hero-actions"><a href="#contact" className="gold-button">Jetzt anfragen</a><a href="#gallery" className="outline-button">Vorher / Nachher ansehen</a></div></div><div className="logo-panel"><img src="/logo.png" alt="Clean Service Gashi Logo" width={841} height={595}/></div></div>
+      <section className="premium-hero"><svg className="slogan-stamp" viewBox="0 0 280 250" role="img" aria-label="Wir machen Sauberkeit sichtbar!"><g transform="rotate(27 140 125)" fill="currentColor"><path d="M65 70 A96 96 0 0 1 215 70 M65 180 A96 96 0 0 0 215 180" fill="none" stroke="currentColor" strokeWidth="6"/><g fontFamily="Arial, Helvetica, sans-serif" fontWeight="700" fontSize="35" textAnchor="middle"><text x="140" y="99">Wir machen</text><text x="140" y="139">Sauberkeit</text><text x="140" y="179">sichtbar!</text></g></g></svg>
+        <div className="hero-inner"><div className="hero-copy"><p className="hero-kicker">CLEAN SERVICE GASHI</p><h1>Professionelle Gebäudereinigung<br/><span>in Hagen & Umgebung</span></h1><div className="hero-actions"><a href="#contact" className="gold-button">Jetzt anfragen</a><a href="#gallery" className="outline-button">Vorher / Nachher ansehen</a></div></div><div className="logo-panel"><img src="/logo-transparent.png" alt="Clean Service Gashi Logo" width={841} height={595}/></div></div>
         <div className="hero-stats"><div><strong>Zuverlässig</strong><p>Gründlicher Service</p></div><div><strong>Flexibel</strong><p>Termine nach Bedarf</p></div><div><strong>Sauber</strong><p>Sichtbare Ergebnisse</p></div></div>
       </section>
 
