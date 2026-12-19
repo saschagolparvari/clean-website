@@ -88,28 +88,29 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
          
 
+          <a className="wordmark" href="#">Clean Service Gashi</a>
           <nav className="hidden items-center gap-8 md:flex">
             <a
               href="#services"
-              className="text-sm font-medium hover:text-teal-600"
+              className="text-sm font-medium hover:text-amber-800"
             >
               Leistungen
             </a>
             <a
               href="#gallery"
-              className="text-sm font-medium hover:text-teal-600"
+              className="text-sm font-medium hover:text-amber-800"
             >
               Galerie
             </a>
             <a
               href="#about"
-              className="text-sm font-medium hover:text-teal-600"
+              className="text-sm font-medium hover:text-amber-800"
             >
               Über uns
             </a>
             <a
               href="#contact"
-              className="text-sm font-medium hover:text-teal-600"
+              className="text-sm font-medium hover:text-amber-800"
             >
               Kontakt
             </a>
@@ -118,7 +119,7 @@ export default function Home() {
           <div className="flex items-center gap-3">
             <a
               href="#contact"
-              className="rounded-2xl bg-teal-600 px-4 py-2 text-sm font-semibold text-white hover:bg-teal-700"
+              className="rounded-2xl bg-amber-800 px-4 py-2 text-sm font-semibold text-white hover:bg-amber-900"
             >
               Angebot anfragen
             </a>
@@ -126,7 +127,7 @@ export default function Home() {
               href="https://wa.me/4917632872879?text=Hallo,%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Reinigung."
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-2xl border border-teal-600 px-4 py-2 text-sm font-semibold text-teal-700 hover:bg-teal-50"
+              className="rounded-2xl border border-amber-800 px-4 py-2 text-sm font-semibold text-amber-900 hover:bg-amber-50"
             >
               WhatsApp
             </a>
@@ -134,81 +135,14 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-2 lg:items-start bg-teal-600 text-white">
-        <div className="flex flex-col justify-center">
-         
-
-          <h1 className="mt-6 text-4xl font-extrabold leading-tight md:text-6xl">
-            Professionelle Gebäudereinigung
-            <br />
-            in Hagen & Umgebung
-          </h1>
-
-          
-
-         
-
-<div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            
-            
-            <div className="flex flex-wrap gap-4">
-             <a
-              href="#contact"
-              className="rounded-2xl bg-teal-600 px-6 py-4 text-base font-semibold text-white shadow-sm hover:bg-teal-700"
-            >
-              Jetzt anfragen
-            </a>
-            <a
-              href="#gallery"
-              className="rounded-2xl border border-slate-300 bg-white px-6 py-4 text-base font-semibold text-slate-900 hover:bg-slate-50"
-            >
-              Vorher / Nachher ansehen
-            </a>
-           
-  
-
- 
- </div>
-          <div className="flex items-center justify-center">
-  <img
-    src="/logo.png"
-    alt="Clean Service Gashi Logo"
-    className="w-[420px] max-w-full bg-white p-6 rounded-2xl shadow-lg"
-  />
-</div>
-</div>
-<div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          
-            <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
-              <p className="text-2xl font-bold text-slate-900">Zuverlässig</p>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                Gründlicher Service
-              </p>
-            </div>
-
-            <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
-              <p className="text-2xl font-bold text-slate-900">Flexibel</p>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                Termine nach Bedarf
-              </p>
-            </div>
-
-            <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
-              <p className="text-2xl font-bold text-slate-900">Sauber</p>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                Sichtbare Ergebnisse
-              </p>
-            </div>
-          </div>
-        </div>
-
-       
-  
+      <section className="premium-hero">
+        <div className="hero-inner"><div className="hero-copy"><p className="hero-kicker">CLEAN SERVICE GASHI</p><h1>Professionelle Gebäudereinigung<br/><span>in Hagen & Umgebung</span></h1><div className="hero-actions"><a href="#contact" className="gold-button">Jetzt anfragen</a><a href="#gallery" className="outline-button">Vorher / Nachher ansehen</a></div></div><div className="logo-panel"><img src="/logo.png" alt="Clean Service Gashi Logo" width={841} height={595}/></div></div>
+        <div className="hero-stats"><div><strong>Zuverlässig</strong><p>Gründlicher Service</p></div><div><strong>Flexibel</strong><p>Termine nach Bedarf</p></div><div><strong>Sauber</strong><p>Sichtbare Ergebnisse</p></div></div>
       </section>
 
       <section id="gallery" className="mx-auto max-w-7xl px-6 py-16">
         <div className="mb-10 text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
             Galerie
           </p>
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -235,7 +169,7 @@ export default function Home() {
 <section id="bewertungen" className="bg-slate-50 py-14">
   <div className="mx-auto max-w-7xl px-6">
     <div className="mb-8 text-center">
-      <p className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+      <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
         Kundenbewertungen
       </p>
       <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -254,7 +188,7 @@ export default function Home() {
         href={GOOGLE_PROFILE_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center justify-center rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700"
+        className="inline-flex items-center justify-center rounded-full bg-amber-800 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-amber-900"
       >
         Alle Bewertungen bei Google ansehen
       </a>
@@ -262,7 +196,7 @@ export default function Home() {
         href={GOOGLE_WRITE_REVIEW_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center justify-center rounded-full border border-teal-600 px-6 py-3 text-sm font-semibold text-teal-700 transition hover:bg-teal-50"
+        className="inline-flex items-center justify-center rounded-full border border-amber-800 px-6 py-3 text-sm font-semibold text-amber-900 transition hover:bg-amber-50"
       >
         ⭐ Jetzt Bewertung abgeben
       </a>
@@ -271,7 +205,7 @@ export default function Home() {
 </section>
       <section id="services" className="mx-auto max-w-7xl px-6 py-16">
         <div className="mb-10">
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
             Leistungen
           </p>
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -301,7 +235,7 @@ export default function Home() {
         className="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:grid-cols-2"
       >
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
             Über uns
           </p>
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -329,19 +263,19 @@ export default function Home() {
 
           <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-700">
             <p>
-              <span className="text-teal-600">✔</span> Gründliche und
+              <span className="text-amber-800">✔</span> Gründliche und
               zuverlässige Reinigung
             </p>
             <p>
-              <span className="text-teal-600">✔</span> Flexible
+              <span className="text-amber-800">✔</span> Flexible
               Terminvereinbarung
             </p>
             <p>
-              <span className="text-teal-600">✔</span> Für Privat- und
+              <span className="text-amber-800">✔</span> Für Privat- und
               Gewerbekunden
             </p>
             <p>
-              <span className="text-teal-600">✔</span> Einsatzgebiet: Hagen &
+              <span className="text-amber-800">✔</span> Einsatzgebiet: Hagen &
               Umgebung
             </p>
           </div>
@@ -351,7 +285,7 @@ export default function Home() {
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-6">
           <div className="mb-10">
-            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
               Einsatzgebiet
             </p>
             <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -380,7 +314,7 @@ export default function Home() {
       <section id="contact" className="bg-slate-900 py-20 text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-2">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-300">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-200">
               Kontakt
             </p>
             <h2 className="mt-3 text-3xl font-bold md:text-4xl">
@@ -392,7 +326,7 @@ export default function Home() {
             </p>
 
             <div className="mt-8 space-y-4 text-sm text-slate-300">
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-teal-300">
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-amber-200">
                 So läuft&apos;s ab
               </p>
               <p>
@@ -417,7 +351,7 @@ export default function Home() {
                 href="https://wa.me/4917632872879"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full bg-green-500 px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-green-600"
+                className="inline-flex items-center rounded-full bg-amber-800 px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-amber-900"
               >
                 📱 Direkt über WhatsApp anfragen
               </a>
@@ -436,7 +370,7 @@ export default function Home() {
         href="https://wa.me/4917632872879?text=Hallo,%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Reinigung."
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-50 rounded-full bg-teal-600 px-5 py-4 text-sm font-semibold text-white shadow-lg transition hover:bg-teal-700"
+        className="fixed bottom-6 right-6 z-50 rounded-full bg-amber-800 px-5 py-4 text-sm font-semibold text-white shadow-lg transition hover:bg-amber-900"
       >
         WhatsApp
       </a>
@@ -452,7 +386,7 @@ export default function Home() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+            <h4 className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
               Leistungen
             </h4>
             <ul className="mt-4 space-y-2 text-sm text-slate-600">
@@ -464,7 +398,7 @@ export default function Home() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-[0.25em] text-teal-700">
+            <h4 className="text-sm font-semibold uppercase tracking-[0.25em] text-amber-900">
               Kontakt
             </h4>
             <div className="mt-4 space-y-2 text-sm text-slate-600">
@@ -473,11 +407,11 @@ export default function Home() {
                 href="https://wa.me/4917632872879?text=Hallo,%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Reinigung."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block hover:text-teal-700"
+                className="block hover:text-amber-900"
               >
                 WhatsApp schreiben
               </a>
-              <a href="#contact" className="block hover:text-teal-700">
+              <a href="#contact" className="block hover:text-amber-900">
                 Kontakt
               </a>
             </div>
@@ -491,13 +425,13 @@ export default function Home() {
 </p>
 <a
   href="/impressum"
-  className="mt-3 inline-block text-teal-700 hover:underline"
+  className="mt-3 inline-block text-amber-900 hover:underline"
 >
   Impressum
   </a> 
 <a
   href="/datenschutz"
-  className="ml-4 inline-block text-teal-700 hover:underline"
+  className="ml-4 inline-block text-amber-900 hover:underline"
 >
   Datenschutz
 </a>
